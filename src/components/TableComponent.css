@@ -1,0 +1,20 @@
+.iim-table th,
+.iim-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+}
+.iim-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+}
+.iim-table tbody tr:nth-child(odd) {
+  background-color: #f9fafb;
+}
+.course-link {
+  color: #1e40af;
+  text-decoration: none;
+}
+.course-link:hover {
+  text-decoration: underline;
+}
